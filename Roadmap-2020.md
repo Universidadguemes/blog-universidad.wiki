@@ -1,3 +1,3 @@
 hola 
 a esto queremos llegar
-![](https://goo.gl/images/7C122i)
+http://www.userjourneys.com/wp-content/uploads/facebook-mockup.png
